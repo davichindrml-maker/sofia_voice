@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Entornos
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# Audio generados
+data/out/
+
+# Uploads temporales
+data/raw/uploads/
+
+# Referencias privadas (quítalo si luego quieres subir refs públicas)
+data/raw/refs/
+
+# Audios y multimedia
+*.wav
+*.mp3
+*.ogg
+*.m4a
+*.mp4
+*.opus
+
+# Modelos
+models/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Temporales
+tmp/
+temp/
+
+# Sistema
+Thumbs.db
+.DS_Store

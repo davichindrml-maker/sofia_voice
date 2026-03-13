@@ -1,0 +1,21 @@
+
+---
+
+# 2) requirements.txt
+
+Este sí lo voy a hacer **limpio**, no con todo tu `pip freeze`, porque si metemos todo eso en requirements va a quedar pesado, frágil y difícil de reinstalar.
+
+Pega esto en `requirements.txt`:
+
+```txt
+TTS==0.22.0
+transformers==4.41.2
+tokenizers==0.19.1
+accelerate==0.33.0
+sentencepiece==0.2.1
+numpy==1.22.0
+scipy==1.11.4
+streamlit==1.40.1
+pydub==0.25.1
+soundfile==0.13.1
+librosa==0.10.0
