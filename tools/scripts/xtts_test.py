@@ -1,7 +1,7 @@
 import os
 
 from TTS.api import TTS
-
+from pathlib import Path 
 # Cargar modelo XTTS v2
 import torch
 use_gpu = torch.cuda.is_available()
@@ -16,11 +16,13 @@ print("GPU:", use_gpu)
 texto = "Hola, soy Sofia. Esta es una prueba de mi voz generada con inteligencia artificial. " \
 "Estoy aprendiendo a hablar gracias a un modelo de texto a voz."
 
-# Ruta de referencia (usa un audio corto limpio de Sofía)
-ref_audio = r"C:\sofia_voice\data\raw\sofia_ref.wav"
-assert os.path.exists(ref_audio), f"No existe: {ref_audio}"
-# Archivo de salida
-salida = r"C:\sofia_voice\data\wav_48k\sofia_tts_test.wav"
+# Raíz del proyecto relativa a este script (tools/scripts/ -> raíz)
+PROJECT = Path(__file__).resolve().parent.parent.parent
+
+ref_audio = PROJECT / "data" / "raw" / "sofia_ref.wav"
+salida = PROJECT / "data" / "wav_48k" / "sofia_tts_test.wav"
+
+assert ref_audio.exists(), f"No existe el archivo de referencia: {ref_audio}"
 
 tts.tts_to_file(
     text=texto,

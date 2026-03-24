@@ -10,9 +10,11 @@ import torch
 from TTS.api import TTS
 
 
-PROJECT = r"C:\sofia_voice"
-RAW_DIR = os.path.join(PROJECT, "data", "raw")
-OUT_DIR = os.path.join(PROJECT, "data", "out")
+# Raíz del proyecto: sube dos niveles desde app/ hasta sofia_voice/
+# Funciona en cualquier máquina sin importar dónde esté clonado el repo
+PROJECT = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT / "data" / "raw"
+OUT_DIR = PROJECT / "data" / "out"
 
 UPLOADS_DIR = os.path.join(RAW_DIR, "uploads")
 REFS_DIR = os.path.join(RAW_DIR, "refs")
